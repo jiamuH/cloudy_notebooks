@@ -30,6 +30,9 @@ dist/
 .ipynb_checkpoints/
 *.ipynb_checkpoints
 
+# Large notebook files
+JWST_spec.ipynb
+
 # IDE
 .vscode/
 .idea/
