@@ -3,6 +3,7 @@
 *.fits
 *.dat
 *.txt
+!requirements.txt
 *.csv
 *.json
 *.yaml
