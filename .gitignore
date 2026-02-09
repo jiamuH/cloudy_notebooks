@@ -46,5 +46,6 @@ Thumbs.db
 
 # Output directories
 line_ratio_plots/
+mcmc_data/
 siiv_oiv_ratio_plots_by_rref/
 mgii_civ_plots_by_rref/
